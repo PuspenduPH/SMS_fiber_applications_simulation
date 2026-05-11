@@ -50,15 +50,15 @@ $$P_{SM} = \left|\sum_{m=0}^{M} a_m^2 \exp\left[i(\beta_0 - \beta_m)L\right]\rig
 
 The SMF fundamental mode is approximated by a **Gaussian**:
 
-$$\Psi_S(r) = \sqrt{\frac{2}{\pi}}\frac{1}{w_S}\exp\!\left(-\frac{r^2}{w_S^2}\right), \quad w_S = a_S\!\left(0.65 + \frac{1.619}{V_S^{3/2}} + \frac{2.879}{V_S^6}\right)$$
+$$\Psi_S(r) = \sqrt{\frac{2}{\pi}}\frac{1}{w_S}\exp\left(-\frac{r^2}{w_S^2}\right), \quad w_S = a_S\left(0.65 + \frac{1.619}{V_S^{3/2}} + \frac{2.879}{V_S^6}\right)$$
 
 MMF modes use **Laguerre–Gaussian** fields:
 
-$$\Psi_m(r) = \sqrt{\frac{2}{\pi}}\frac{1}{w_M}L_m\!\left(\frac{2r^2}{w_M^2}\right)\exp\!\left(-\frac{r^2}{w_M^2}\right), \quad w_M = a_M\sqrt{\frac{2}{V_M}}$$
+$$\Psi_m(r) = \sqrt{\frac{2}{\pi}}\frac{1}{w_M}L_m\left(\frac{2r^2}{w_M^2}\right)\exp\left(-\frac{r^2}{w_M^2}\right), \quad w_M = a_M\sqrt{\frac{2}{V_M}}$$
 
 Excitation coefficients are computed via the overlap integral:
 
-$$a_m = 2\pi\int_0^{\infty} \Psi_S(r)\,\Psi_m(r)\,r\,dr$$
+$$a_m = 2\pi\int_0^{\infty} \Psi_S(r)\Psi_m(r)rdr$$
 
 ### Propagation Constants (Parabolic-Index MMF)
 
@@ -68,11 +68,11 @@ $$\beta_m = k_0 n_{co}\left[1 - \frac{2(2m+1)\sqrt{2\Delta}}{k_0 a_M n_{co}}\rig
 
 **Temperature sensing** — thermal expansion + thermo-optic effect:
 
-$$\phi_m(T) = (\beta_0 - \beta_m)(L - l) + (\tilde{\beta}_0 - \tilde{\beta}_m)\,l\,(1 + \alpha_T\Delta T)$$
+$$\phi_m(T) = (\beta_0 - \beta_m)(L - l) + (\tilde{\beta}_0 - \tilde{\beta}_m)l(1 + \alpha_T\Delta T)$$
 
 **Strain sensing** — elongation + photoelastic effect:
 
-$$\phi_m(\varepsilon) = (\beta_0 - \beta_m)(L - l) + (\tilde{\beta}_0 - \tilde{\beta}_m)\,l\,(1 + \varepsilon)$$
+$$\phi_m(\varepsilon) = (\beta_0 - \beta_m)(L - l) + (\tilde{\beta}_0 - \tilde{\beta}_m)l(1 + \varepsilon)$$
 
 ### Sellmeier Dispersion & Dopant Interpolation
 
